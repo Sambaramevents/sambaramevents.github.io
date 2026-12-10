@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://chanduyadav1197-commits.github.io/sambaram-events/sitemap.xml
+Sitemap: https://sambaramevents.github.io/sitemap.xml
